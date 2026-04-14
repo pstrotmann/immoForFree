@@ -151,6 +151,13 @@
 						<g:formatNumber number="${mietvertragInstance.heikoVj}" type="number" minFractionDigits="2" format="#,##0.00"/>
 					</span>
 				</li>
+				
+				<li class="fieldcontain">
+					<span id="voraus-label" class="property-label"><g:message code="mietvertrag.voraus.label" default="Vorauszahlung VJ" /></span>
+					<span class="property-value" aria-labelledby="voraus-label">
+						<g:formatNumber number="${mietvertragInstance.heikoVj+mietvertragInstance.nebkoVj}" type="number" minFractionDigits="2" format="#,##0.00"/>
+					</span>
+				</li>
 			
 				<g:if test="${mietvertragInstance?.vertragsstaende}">
 				<li class="fieldcontain">
