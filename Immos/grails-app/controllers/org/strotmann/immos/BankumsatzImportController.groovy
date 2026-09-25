@@ -82,7 +82,7 @@ class BankumsatzImportController {
 	
 	boolean inDB (Bankumsatz b) {
 		List <Bankumsatz> bList = 
-		Bankumsatz.findAllByValutadatumAndVerwendungszweckAndBeguenstigterZahlungspflichtigerAndBetrag (b.valutadatum, b.verwendungszweck, b.beguenstigterZahlungspflichtiger, b.betrag)
+		Bankumsatz.findAllByValutadatumAndVerwendungszweckAndBeguenstigterZahlungspflichtigerAndBetragAndKundenreferenz (b.valutadatum, b.verwendungszweck, b.beguenstigterZahlungspflichtiger, b.betrag, b.kundenreferenz)
 		if (bList.empty)
 			return false
 		else
