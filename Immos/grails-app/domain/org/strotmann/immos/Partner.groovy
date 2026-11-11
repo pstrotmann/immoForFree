@@ -88,7 +88,7 @@ class Partner implements Comparable {
 			heute.setTime(new Date())}
 		partnerrolle.each {Partnerrolle paro ->
 			if (paro.dienstleistungsvertrag)
-				if (paro.dienstleistungsvertrag.vertragsende == null || heute.getTime() < paro.dienstleistungsvertrag.vertragsende)
+				//if (paro.dienstleistungsvertrag.vertragsende == null || heute.getTime() < paro.dienstleistungsvertrag.vertragsende)
 					dienstleistungsvertraege << paro.dienstleistungsvertrag
 		}
 		dienstleistungsvertraege
