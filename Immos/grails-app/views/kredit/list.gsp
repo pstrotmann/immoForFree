@@ -75,38 +75,17 @@
 				</g:each>
 				</tbody>
 				<tfoot>
+					
 					<tr>
 						<td></td>
 					
 						<td></td>
 					
-						<td><div align = right><g:message code="kredit.summe.label" default="Summen:" /></div></td>
-					
-						<td><div align = right><g:formatNumber number="${kreditInstanceList.summen[0]}" type="number" minFractionDigits="2" maxFractionDigits="2" format="#,##0.00"/></div></td>
-						
-						<td><div align = right>%</div></td>
-						
-						<td><div align = center><g:formatNumber number="${Kredit.durchschnittProz("all")}" type="number" minFractionDigits="2" maxFractionDigits="2" format="#,##0.00"/></div></td>
-						
-						<td></td>
-						
-						<td><div align = right><g:formatNumber number="${kreditInstanceList.sumRate[0]}" type="number" minFractionDigits="2" maxFractionDigits="2" format="#,##0.00"/></div></td>
-						
-						<td><div align = right><g:formatNumber number="${kreditInstanceList.sumZins[0]}" type="number" minFractionDigits="2" maxFractionDigits="2" format="#,##0.00"/></div></td>
-						
-						<td><div align = right><g:formatNumber number="${kreditInstanceList.sumTilg[0]}" type="number" minFractionDigits="2" maxFractionDigits="2" format="#,##0.00"/></div></td>
-						
-					</tr>
-					<tr>
-						<td></td>
-					
-						<td></td>
-					
-						<td><div align = right><g:message code="kredit.summe.label" default="Sparkasse" /></div></td>
+						<td><div align = right><g:message code="kredit.summe.label" default="Summen" /></div></td>
 					
 						<td><div align = right><g:formatNumber number="${kreditInstanceList.summen[2]}" type="number" minFractionDigits="2" maxFractionDigits="2" format="#,##0.00"/></div></td>
 						
-						<td><div align = right><g:formatNumber number="${kreditInstanceList.sumProz[2]}" type="number" minFractionDigits="2" maxFractionDigits="2" format="#,##0.00"/></div></td>
+						<td></td>
 						
 						<td><div align = center><g:formatNumber number="${Kredit.durchschnittProz("spk")}" type="number" minFractionDigits="2" maxFractionDigits="2" format="#,##0.00"/></div></td>
 						
@@ -118,27 +97,7 @@
 						
 						<td><div align = right><g:formatNumber number="${kreditInstanceList.sumTilg[2]}" type="number" minFractionDigits="2" maxFractionDigits="2" format="#,##0.00"/></div></td>
 					</tr>
-					<tr>
-						<td></td>
 					
-						<td></td>
-					
-						<td><div align = right><g:message code="kredit.summe.label" default="Wüstenrot" /></div></td>
-					
-						<td><div align = right><g:formatNumber number="${kreditInstanceList.summen[3]}" type="number" minFractionDigits="2" maxFractionDigits="2" format="#,##0.00"/></div></td>
-						
-						<td><div align = right><g:formatNumber number="${kreditInstanceList.sumProz[3]}" type="number" minFractionDigits="2" maxFractionDigits="2" format="#,##0.00"/></div></td>
-						
-						<td><div align = center><g:formatNumber number="${Kredit.durchschnittProz("wue")}" type="number" minFractionDigits="2" maxFractionDigits="2" format="#,##0.00"/></div></td>
-						
-						<td></td>
-						
-						<td><div align = right><g:formatNumber number="${kreditInstanceList.sumRate[3]}" type="number" minFractionDigits="2" maxFractionDigits="2" format="#,##0.00"/></div></td>
-						
-						<td><div align = right><g:formatNumber number="${kreditInstanceList.sumZins[3]}" type="number" minFractionDigits="2" maxFractionDigits="2" format="#,##0.00"/></div></td>
-						
-						<td><div align = right><g:formatNumber number="${kreditInstanceList.sumTilg[3]}" type="number" minFractionDigits="2" maxFractionDigits="2" format="#,##0.00"/></div></td>
-					</tr>
 				</tfoot>
 			</table>
 			<div class="pagination">
