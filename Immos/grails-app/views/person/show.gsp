@@ -138,6 +138,17 @@
 				</li>
 				</g:if>
 				
+				<g:if test="${personInstance?.dienstleistungsvertraege}">
+				<li class="fieldcontain">
+					<span id="dienstleistungsvertraege-label" class="property-label"><g:message code="person.dienstleistungsvertraege.label" default="Dienstleistungsverträge" /></span>
+					
+						<g:each in="${personInstance.dienstleistungsvertraege}" var="d">
+						<span class="property-value" aria-labelledby="dienstleistungsvertraege-label"><g:link controller="dienstleistungsvertrag" action="show" id="${d.id}">${d}</g:link></span>
+						</g:each>
+					
+				</li>
+				</g:if>
+				
 				<g:if test="${personInstance?.ansprechpartner}">
 				<li class="fieldcontain">
 					<span id="ansprechpartner-label" class="property-label"><g:message code="person.ansprechpartner.label" default="Ansprechpartner" /></span>
